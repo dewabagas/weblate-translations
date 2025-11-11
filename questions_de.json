@@ -1,0 +1,17 @@
+{
+  "questions": [
+    {
+      "id": "1Z5HqLcw0laLIVRqU2n4",
+      "media": { "url": "wemind_self/audio/step_6.1.mp3", "type": "audio" },
+      "buttons": [
+        { "action": "6.3", "title": "Senden", "style": "light" }
+      ],
+      "title": "<b>Du hast großartige Fortschritte gemacht!</b> ...",
+      "type": "freeText",
+      "step": "6.1"
+    }
+  ],
+  "timestamp": "2025-11-03T07:50:04.968Z",
+  "version": "1.0",
+  "collection": "questions_v2"
+}
